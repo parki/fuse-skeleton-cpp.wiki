@@ -1,0 +1,1 @@
+This is a skeleton implementation of a libfuse application. Add functionality to the fusedrive.cpp stub functions.
